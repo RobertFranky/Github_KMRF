@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAMTE MBOSSI ROBERT FRANKY - Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a0a2e 100%);
+            color: #e0e0e0;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        header {
+            background: rgba(10, 10, 10, 0.95);
+            border-bottom: 3px solid #8b5cf6;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(139, 92, 246, 0.3);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            color: #a78bfa;
+            margin-bottom: 0.5rem;
+            text-shadow: 0 0 20px rgba(139, 92, 246, 0.5);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #c4b5fd;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 3rem auto;
+            padding: 0 2rem;
+        }
+
+        section {
+            background: rgba(26, 10, 46, 0.6);
+            border: 2px solid #6d28d9;
+            border-radius: 15px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 8px 32px rgba(139, 92, 246, 0.2);
+            backdrop-filter: blur(10px);
+        }
+
+        h2 {
+            color: #a78bfa;
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 2px solid #8b5cf6;
+            padding-bottom: 0.5rem;
+        }
+
+        .about-content {
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .project-card {
+            background: linear-gradient(145deg, #1a0a2e, #2d1b4e);
+            border: 2px solid #7c3aed;
+            border-radius: 12px;
+            padding: 1.5rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 40px rgba(139, 92, 246, 0.4);
+            border-color: #a78bfa;
+        }
+
+        .project-card h3 {
+            color: #c4b5fd;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .project-card p {
+            color: #d1d5db;
+            margin-bottom: 0.5rem;
+        }
+
+        .tech-tag {
+            display: inline-block;
+            background: #6d28d9;
+            color: #e9d5ff;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin: 0.5rem 0.3rem 0 0;
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact p {
+            font-size: 1.1rem;
+            margin: 0.5rem 0;
+        }
+
+        .contact a {
+            color: #a78bfa;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .contact a:hover {
+            color: #c4b5fd;
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #9ca3af;
+            border-top: 2px solid #6d28d9;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>KAMTE MBOSSI ROBERT FRANKY</h1>
+        <p>HND Year 2 | Network & Security Student</p>
+    </header>
+
+    <div class="container">
+        <section class="about">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <p>Welcome to my portfolio! I'm a dedicated Network and Security student currently in my second year of Higher National Diploma studies. I'm passionate about cybersecurity, network infrastructure, and protecting digital assets from emerging threats.</p>
+                <p>Through my studies and hands-on projects, I've developed strong skills in network configuration, security protocols, and system administration. I'm always eager to learn new technologies and tackle complex security challenges.</p>
+            </div>
+        </section>
+
+        <section class="projects">
+            <h2>My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Network Security Infrastructure</h3>
+                    <p>Designed and implemented a secure network infrastructure for a small business environment, including firewall configuration, VLANs, and intrusion detection systems.</p>
+                    <p><strong>Key Features:</strong></p>
+                    <p>• Firewall rule implementation<br>
+                    • Network segmentation with VLANs<br>
+                    • IDS/IPS configuration<br>
+                    • Security audit and documentation</p>
+                    <div>
+                        <span class="tech-tag">Cisco</span>
+                        <span class="tech-tag">Firewalls</span>
+                        <span class="tech-tag">VLANs</span>
+                        <span class="tech-tag">IDS/IPS</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h3>Penetration Testing Lab</h3>
+                    <p>Created a virtual penetration testing lab environment to practice ethical hacking techniques, vulnerability assessment, and security testing methodologies.</p>
+                    <p><strong>Key Features:</strong></p>
+                    <p>• Virtual lab setup with Kali Linux<br>
+                    • Network scanning and enumeration<br>
+                    • Vulnerability exploitation<br>
+                    • Security reporting and remediation</p>
+                    <div>
+                        <span class="tech-tag">Kali Linux</span>
+                        <span class="tech-tag">Metasploit</span>
+                        <span class="tech-tag">Nmap</span>
+                        <span class="tech-tag">Wireshark</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact">
+            <h2>Get In Touch</h2>
+            <p>I'm always interested in discussing cybersecurity, networking projects, and learning opportunities.</p>
+            <p>Email: <a href="mailto:robert.kamte@example.com">robert.kamte@example.com</a></p>
+            <p>LinkedIn: <a href="#">linkedin.com/in/robert-kamte</a></p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 KAMTE MBOSSI ROBERT FRANKY. All rights reserved.</p>
+    </footer>
+</body>
+</html>
